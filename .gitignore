@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (real datasets are large — only keep sample/)
+data/*.csv
+data/*.zip
+data/*.json
+data/instacart_2017_05_01/
+!data/sample/
+!data/download_data.py
+
+# Outputs (regenerable)
+outputs/figures/*.png
+outputs/figures/*.pdf
+outputs/figures/*.svg
+!outputs/figures/.gitkeep
+
+# Environment
+.env
+*.log
